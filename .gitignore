@@ -1,0 +1,5 @@
+tracker.env
+backups/
+.venv/
+__pycache__/
+.tmp_*
